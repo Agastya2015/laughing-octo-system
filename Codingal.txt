@@ -1,0 +1,2 @@
+File In Write Mode ....Hi! I Am Penguin. I am 1 yr Old
+ File in append mode ......Hi! I am Penguin. I am 1 yr OldHi! I am Penguin. I am 1 yr OldHi! I am Agastya. I am 10 yr OldHi! I am Agastya. I am 10 years oldHi! I am Agastya. I am 10 years oldHi! I am Agastya. I am 10 years oldHi! I am Agastya. I am 10 years oldHi! I am Agastya. I am 10 years old Hi! I am Agastya. I am 10 years old 
